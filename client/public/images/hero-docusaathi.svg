@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <defs>
+    <linearGradient id="bgGlow" x1="60" y1="30" x2="500" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="softBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1e40af" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Soft backdrop blob -->
+  <rect x="28" y="24" width="504" height="392" rx="36" fill="url(#bgGlow)"/>
+  <circle cx="465" cy="90" r="46" fill="#bfdbfe" opacity="0.55"/>
+  <circle cx="95" cy="355" r="34" fill="#93c5fd" opacity="0.35"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#93c5fd" opacity="0.5">
+    <circle cx="72" cy="70" r="3"/><circle cx="92" cy="70" r="3"/><circle cx="112" cy="70" r="3"/>
+    <circle cx="72" cy="90" r="3"/><circle cx="92" cy="90" r="3"/><circle cx="112" cy="90" r="3"/>
+    <circle cx="448" cy="350" r="3"/><circle cx="468" cy="350" r="3"/><circle cx="488" cy="350" r="3"/>
+  </g>
+
+  <!-- Main Document Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="128" y="64" width="276" height="312" rx="22" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
+  </g>
+
+  <!-- Document Header -->
+  <rect x="156" y="92" width="110" height="14" rx="7" fill="#1d4ed8"/>
+  <rect x="156" y="116" width="175" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="156" y="132" width="142" height="8" rx="4" fill="#e2e8f0"/>
+
+  <!-- Red Flag Highlighted Clause -->
+  <rect x="152" y="158" width="228" height="58" rx="12" fill="#fef2f2" stroke="#fecaca" stroke-width="1.5"/>
+  <circle cx="172" cy="180" r="9" fill="#ef4444"/>
+  <path d="M172 175v5M172 184h.01" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <rect x="190" y="172" width="134" height="8" rx="4" fill="#991b1b" opacity="0.8"/>
+  <rect x="190" y="188" width="170" height="7" rx="3.5" fill="#fca5a5"/>
+  <rect x="190" y="201" width="118" height="7" rx="3.5" fill="#fecaca"/>
+
+  <!-- Amber Caution Clause -->
+  <rect x="152" y="228" width="228" height="52" rx="12" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  <circle cx="172" cy="249" r="9" fill="#f59e0b"/>
+  <path d="M172 244v5M172 253h.01" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <rect x="190" y="241" width="120" height="8" rx="4" fill="#92400e" opacity="0.8"/>
+  <rect x="190" y="257" width="156" height="7" rx="3.5" fill="#fcd34d"/>
+
+  <!-- Safe Clause Lines -->
+  <rect x="152" y="294" width="228" height="52" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+  <circle cx="172" cy="315" r="9" fill="#2563eb"/>
+  <path d="M168 315l3 3 5-6" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="190" y="307" width="144" height="8" rx="4" fill="#1e40af" opacity="0.85"/>
+  <rect x="190" y="323" width="116" height="7" rx="3.5" fill="#93c5fd"/>
+
+  <!-- Floating Shield Badge (Top Right) -->
+  <g filter="url(#cardShadow)">
+    <rect x="364" y="84" width="114" height="114" rx="24" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
+    <path d="M421 108l30 12v22c0 20-13 37-30 43-17-6-30-23-30-43v-22l30-12z" fill="url(#blueGrad)"/>
+    <path d="M410 142l8 8 15-16" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Floating Magnifying Glass (Bottom Right) -->
+  <g filter="url(#cardShadow)">
+    <circle cx="404" cy="288" r="46" fill="#ffffff" stroke="url(#blueGrad)" stroke-width="8"/>
+    <circle cx="404" cy="288" r="32" fill="#eff6ff"/>
+    <path d="M391 288h26M391 278h18M391 298h20" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M438 322l32 32" stroke="#1d4ed8" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- Floating Privacy Pill (Bottom Left) -->
+  <g filter="url(#cardShadow)">
+    <rect x="58" y="232" width="118" height="62" rx="16" fill="#ffffff" stroke="#dbeafe" stroke-width="2"/>
+    <rect x="74" y="249" width="22" height="22" rx="7" fill="#dbeafe"/>
+    <path d="M81 260v-3a4 4 0 018 0v3m-10 0h12v9H79v-9z" stroke="#1d4ed8" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="104" y="250" width="56" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="104" y="263" width="42" height="6" rx="3" fill="#60a5fa"/>
+  </g>
+</svg>

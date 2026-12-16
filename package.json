@@ -1,19 +1,35 @@
 {
   "name": "sgs-finding-red-flags",
   "version": "1.0.0",
-  "description": "> Upload your **rent agreement**, **offer letter**, or **legal/bank notice** and get a plain Hinglish / Hindi / English explanation, highlighted red flags, key terms in a table, and a ready-to-send counter-draft, in seconds and at zero cost.",
-  "license": "(ISC)",
+  "description": "DocuSaathi (SGS Finding Red Flags) — Indian legal-document analyzer for students, bachelors, and freshers.",
+  "license": "ISC",
   "author": "SGS Gaurav",
   "type": "module",
-  "main": "server.js",
+  "main": "server/server.js",
   "scripts": {
     "server": "node server/server.js",
-    "dev": "node --watch server/server.js"
+    "dev": "node --watch server/server.js",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "dev:all": "concurrently -n SERVER,CLIENT -c blue,cyan \"npm run dev\" \"npm run client\""
   },
   "dependencies": {
+    "@google/genai": "^3.10.0",
+    "bcryptjs": "^3.0.3",
     "colors": "^1.4.0",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "mongoose": "^9.13.6"
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "morgan": "^1.12.1",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
   }
 }

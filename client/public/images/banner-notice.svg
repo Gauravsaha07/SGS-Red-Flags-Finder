@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="noticeBg" x1="0" y1="0" x2="360" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="noticeBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="24" fill="url(#noticeBg)"/>
+  <circle cx="295" cy="166" r="32" fill="#bfdbfe" opacity="0.5"/>
+
+  <!-- Official Notice Card -->
+  <rect x="52" y="42" width="136" height="142" rx="16" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="70" y="60" width="76" height="10" rx="5" fill="#1d4ed8"/>
+  <rect x="70" y="80" width="98" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="70" y="94" width="84" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="70" y="114" width="98" height="28" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <circle cx="84" cy="128" r="6" fill="#f59e0b"/>
+  <rect x="96" y="125" width="60" height="6" rx="3" fill="#b45309" opacity="0.7"/>
+  <rect x="70" y="152" width="68" height="16" rx="8" fill="#eff6ff"/>
+
+  <!-- Envelope & Deadline Clock -->
+  <rect x="198" y="62" width="112" height="84" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <path d="M204 70l50 36 50-36" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="254" cy="154" r="30" fill="url(#noticeBlue)" stroke="#ffffff" stroke-width="4"/>
+  <path d="M254 140v15l10 6" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

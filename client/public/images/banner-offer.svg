@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="offerBg" x1="0" y1="0" x2="360" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="offerBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="24" fill="url(#offerBg)"/>
+  <circle cx="62" cy="56" r="28" fill="#bfdbfe" opacity="0.6"/>
+  <!-- Laptop Base -->
+  <rect x="46" y="158" width="184" height="14" rx="7" fill="#1e40af"/>
+  <rect x="64" y="66" width="148" height="92" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="3"/>
+  <rect x="78" y="82" width="70" height="9" rx="4.5" fill="#2563eb"/>
+  <rect x="78" y="100" width="118" height="7" rx="3.5" fill="#cbd5e1"/>
+  <rect x="78" y="114" width="96" height="7" rx="3.5" fill="#e2e8f0"/>
+  <rect x="78" y="130" width="52" height="14" rx="7" fill="#dbeafe"/>
+
+  <!-- Offer Letter Sheet -->
+  <rect x="196" y="34" width="116" height="144" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="214" y="54" width="64" height="9" rx="4.5" fill="#1d4ed8"/>
+  <rect x="214" y="74" width="80" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="214" y="88" width="66" height="6" rx="3" fill="#e2e8f0"/>
+  <!-- CTC Rupee Pill -->
+  <rect x="214" y="106" width="80" height="26" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <circle cx="228" cy="119" r="7" fill="#2563eb"/>
+  <rect x="242" y="116" width="40" height="6" rx="3" fill="#1e40af"/>
+  <!-- Red Flag Box -->
+  <rect x="214" y="142" width="80" height="20" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <circle cx="225" cy="152" r="4" fill="#ef4444"/>
+  <rect x="234" y="149" width="48" height="6" rx="3" fill="#ef4444" opacity="0.7"/>
+
+  <!-- Briefcase Badge -->
+  <rect x="150" y="136" width="52" height="44" rx="12" fill="url(#offerBlue)" stroke="#ffffff" stroke-width="4"/>
+  <path d="M168 136v-5a3 3 0 013-3h10a3 3 0 013 3v5" stroke="#1d4ed8" stroke-width="3"/>
+  <path d="M158 156h36" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

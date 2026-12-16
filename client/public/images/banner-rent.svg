@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" fill="none">
+  <defs>
+    <linearGradient id="rentBg" x1="0" y1="0" x2="360" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="rentBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="220" rx="24" fill="url(#rentBg)"/>
+  <circle cx="305" cy="54" r="30" fill="#bfdbfe" opacity="0.6"/>
+  <!-- Apartment Building -->
+  <rect x="52" y="54" width="116" height="132" rx="14" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <path d="M44 62l66-32 66 32" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="74" y="82" width="24" height="24" rx="5" fill="#dbeafe"/>
+  <rect x="118" y="82" width="24" height="24" rx="5" fill="#dbeafe"/>
+  <rect x="74" y="118" width="24" height="24" rx="5" fill="#dbeafe"/>
+  <rect x="118" y="118" width="24" height="24" rx="5" fill="#93c5fd"/>
+  <rect x="94" y="154" width="32" height="32" rx="6" fill="url(#rentBlue)"/>
+
+  <!-- Rental Agreement Doc -->
+  <rect x="196" y="42" width="116" height="142" rx="16" fill="#ffffff" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="214" y="62" width="60" height="9" rx="4.5" fill="#1d4ed8"/>
+  <rect x="214" y="82" width="80" height="6" rx="3" fill="#cbd5e1"/>
+  <rect x="214" y="96" width="72" height="6" rx="3" fill="#e2e8f0"/>
+  <rect x="214" y="114" width="80" height="22" rx="6" fill="#fef2f2" stroke="#fecaca"/>
+  <circle cx="226" cy="125" r="4" fill="#ef4444"/>
+  <rect x="236" y="122" width="48" height="6" rx="3" fill="#f87171"/>
+  <rect x="214" y="148" width="52" height="18" rx="9" fill="#eff6ff" stroke="#bfdbfe"/>
+
+  <!-- Key Icon Badge -->
+  <circle cx="182" cy="158" r="26" fill="url(#rentBlue)" stroke="#ffffff" stroke-width="4"/>
+  <circle cx="176" cy="158" r="6" stroke="#ffffff" stroke-width="2.5"/>
+  <path d="M182 158h14m-4 0v5m-5-5v4" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
