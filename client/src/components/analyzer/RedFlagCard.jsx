@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Flag, Copy, Check, Quote, ShieldCheck } from "lucide-react";
+import { Flag, Copy, Check, Quote, ShieldCheck, AlertCircle } from "lucide-react";
 import toast from "react-hot-toast";
 
 const SEVERITY_STYLES = {
@@ -81,9 +81,17 @@ export default function RedFlagCard({
 
         {/* Original Clause Quote Block */}
         <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50/80 p-3.5">
-          <div className="flex items-center gap-1.5 text-[11px] font-bold tracking-wider text-slate-500 uppercase">
-            <Quote className="h-3.5 w-3.5 text-blue-600" />
-            <span>Exact Original Clause From Document</span>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-1.5 text-[11px] font-bold tracking-wider text-slate-500 uppercase">
+              <Quote className="h-3.5 w-3.5 text-blue-600" />
+              <span>Exact Original Clause From Document</span>
+            </div>
+            {flag.quoteVerified === false && (
+              <span className="inline-flex items-center gap-1 rounded-full border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-800">
+                <AlertCircle className="h-3 w-3" />
+                quote could not be verified
+              </span>
+            )}
           </div>
           <blockquote className="mt-1.5 text-xs leading-relaxed text-slate-800 italic sm:text-sm">
             &ldquo;{flag.originalClause}&rdquo;
@@ -138,6 +146,11 @@ export default function RedFlagCard({
           <p className="mt-1.5 text-sm leading-relaxed text-emerald-950">
             {flag.suggestedSaferClause}
           </p>
+          {flag.suggestedSaferClauseSimple && (
+            <p className="mt-2 border-t border-emerald-200/70 pt-2 text-xs leading-relaxed text-emerald-800">
+              <strong>Simple meaning:</strong> {flag.suggestedSaferClauseSimple}
+            </p>
+          )}
         </div>
       </div>
     </article>
