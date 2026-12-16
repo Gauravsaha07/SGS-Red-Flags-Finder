@@ -2,6 +2,7 @@ import express from "express"
 import dotenv from "dotenv"
 dotenv.config()
 import colors from "colors"
+import connectDB from "./config/dbConfig.js";
 
 const PORT = process.env.PORT || 5000
 
@@ -16,3 +17,5 @@ app.get("/" , (req,res) => {
 app.listen(PORT , () => {
     console.log(`SERVER IS RUNNING AT PORT : ${PORT}`.bgBlue)
 })
+
+connectDB()
